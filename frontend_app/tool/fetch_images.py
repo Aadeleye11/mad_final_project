@@ -22,6 +22,8 @@ import sys
 import urllib.parse
 import urllib.request
 
+import utils.transport
+import utils.session
 SEED = pathlib.Path("assets/data/attractions_seed.json")
 IMAGE_DIR = pathlib.Path("assets/images")
 CREDITS = pathlib.Path("IMAGE_CREDITS.md")
